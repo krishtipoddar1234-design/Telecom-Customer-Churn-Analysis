@@ -51,7 +51,8 @@ Telecom-Customer-Churn-Analysis/
 │   ├── 05_visualization.ipynb
 │   └── 06_mysql_integration.ipynb
 │
-├── customer_churn_analysis.sql
+├── sql
+|   ├── customer_churn_analysis.sql
 │
 └── README.md
 ```
